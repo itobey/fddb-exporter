@@ -5,9 +5,9 @@ import dev.itobey.adapter.api.fddb.exporter.domain.BodyMeasurement;
 import dev.itobey.adapter.api.fddb.exporter.service.persistence.BodyMeasurementStore;
 import org.junit.jupiter.api.Test;
 import org.springframework.data.mongodb.core.MongoTemplate;
-import org.testcontainers.containers.MongoDBContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
+import org.testcontainers.mongodb.MongoDBContainer;
 
 import java.time.Instant;
 import java.util.List;
@@ -22,7 +22,7 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 @Testcontainers
 class BodyMeasurementStoreIT {
     @Container
-    static final MongoDBContainer MONGO = new MongoDBContainer("mongo:7.0.9");
+    static final MongoDBContainer MONGO = new MongoDBContainer("mongo:9.0.9").withReplicaSet();
 
     @Test
     void blankVisibleFieldsClearStoredValuesAndPreserveHiddenValues() {

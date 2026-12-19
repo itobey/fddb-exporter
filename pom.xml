@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.1</version>
     </parent>
     <groupId>dev.itobey.adapter.api.fddb.exporter</groupId>
     <artifactId>fddbexporter</artifactId>
@@ -14,22 +14,26 @@
     <description>Exports data from fddb.info to a database and supports endpoints to query the data</description>
     <properties>
         <java.version>21</java.version>
-        <spring-cloud.version>2025.1.5</spring-cloud.version>
-        <vaadin.version>25.3.6</vaadin.version>
+        <spring-cloud.version>2026.0.1</spring-cloud.version>
+        <vaadin.version>25.4.0</vaadin.version>
         <jsoup.version>1.24.1</jsoup.version>
         <commons-lang3.version>3.22.0</commons-lang3.version>
         <mapstruct.version>1.6.3</mapstruct.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
         <influxdb-client-java.version>8.0.0</influxdb-client-java.version>
         <commons-io.version>2.22.0</commons-io.version>
-        <jasypt-spring-boot-starter.version>4.0.4</jasypt-spring-boot-starter.version>
-        <java-telegram-bot-api.version>10.4.0</java-telegram-bot-api.version>
-        <springdoc-openapi-starter-webmvc-ui.version>3.2.1</springdoc-openapi-starter-webmvc-ui.version>
+        <jasypt-spring-boot-starter.version>6.0.0</jasypt-spring-boot-starter.version>
+        <java-telegram-bot-api.version>10.4.1</java-telegram-bot-api.version>
+        <springdoc-openapi-starter-webmvc-ui.version>3.3.0</springdoc-openapi-starter-webmvc-ui.version>
         <opencsv.version>5.12.0</opencsv.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <wiremock-spring-boot.version>4.4.3</wiremock-spring-boot.version>
-        <jasypt-maven-plugin.version>4.0.4</jasypt-maven-plugin.version>
-        <spring-ai.version>2.1.0</spring-ai.version>
+        <wiremock-spring-boot.version>4.4.5</wiremock-spring-boot.version>
+        <jasypt-maven-plugin.version>6.0.0</jasypt-maven-plugin.version>
+        <spring-ai.version>2.1.1</spring-ai.version>
+        <jackson-2-bom.version>2.23.1</jackson-2-bom.version>
+        <git-commit-id-maven-plugin.version>10.1.1</git-commit-id-maven-plugin.version>
+        <maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
     </properties>
 
     <dependencyManagement>

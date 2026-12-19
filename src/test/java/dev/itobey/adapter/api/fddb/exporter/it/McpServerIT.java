@@ -21,9 +21,9 @@ import org.springframework.data.mongodb.core.MongoTemplate;
 import org.springframework.data.mongodb.core.query.Query;
 import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.context.bean.override.mockito.MockitoSpyBean;
-import org.testcontainers.containers.MongoDBContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
+import org.testcontainers.mongodb.MongoDBContainer;
 
 import java.time.Duration;
 import java.time.LocalDate;
@@ -56,7 +56,7 @@ class McpServerIT {
 
     @Container
     @ServiceConnection
-    static MongoDBContainer mongoDBContainer = new MongoDBContainer("mongo:7.0.9");
+    static MongoDBContainer mongoDBContainer = new MongoDBContainer("mongo:9.0.9").withReplicaSet();
 
     @LocalServerPort
     private int port;

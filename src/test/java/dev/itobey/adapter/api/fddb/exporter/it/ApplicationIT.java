@@ -26,9 +26,9 @@ import org.springframework.test.context.ActiveProfiles;
 import org.springframework.test.context.DynamicPropertyRegistry;
 import org.springframework.test.context.DynamicPropertySource;
 import org.testcontainers.containers.InfluxDBContainer;
-import org.testcontainers.containers.MongoDBContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
+import org.testcontainers.mongodb.MongoDBContainer;
 import org.testcontainers.utility.DockerImageName;
 
 import java.time.LocalDate;
@@ -62,11 +62,11 @@ class ApplicationIT {
 
     @Container
     @ServiceConnection
-    static MongoDBContainer mongoDBContainer = new MongoDBContainer("mongo:7.0.9");
+    static MongoDBContainer mongoDBContainer = new MongoDBContainer("mongo:9.0.9").withReplicaSet();
 
     @Container
     static InfluxDBContainer<?> influxDBContainer =
-            new InfluxDBContainer<>(DockerImageName.parse("influxdb:2.0.7"))
+            new InfluxDBContainer<>(DockerImageName.parse("influxdb:2.10.3"))
                     .withAdminToken(ADMIN_TOKEN);
 
     @Autowired
