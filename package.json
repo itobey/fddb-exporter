@@ -120,7 +120,7 @@
     "@vaadin/form-layout": "25.3.5",
     "@vaadin/grid": "25.3.5",
     "@vaadin/horizontal-layout": "25.3.5",
-    "@vaadin/icon": "25.3.5",
+    "@vaadin/icon": "25.3.6",
     "@vaadin/icons": "25.3.5",
     "@vaadin/input-container": "25.3.5",
     "@vaadin/integer-field": "25.3.5",
