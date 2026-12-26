@@ -166,7 +166,7 @@
     "react-dom": "$react-dom",
     "react-router": "$react-router",
     "workbox-build": {
-      "glob": "15.0.0"
+      "glob": "15.0.15"
     }
   }
 }
